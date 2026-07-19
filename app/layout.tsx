@@ -21,9 +21,9 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AgentForge — Build agents that finish the job",
+  title: "FFF Foundation — Forge · Fund · Flourish",
   description:
-    "AgentForge gives your team the runtime, tools, and guardrails to ship autonomous AI agents into production.",
+    "FFF Foundation gives early founders the runtime, tools, and guardrails to ship autonomous AI agents into production.",
 };
 
 export default function RootLayout({

@@ -26,12 +26,12 @@ export default function Footer() {
                 <Flame className="h-4 w-4 text-ember" strokeWidth={2.25} />
               </span>
               <span className="font-display font-semibold text-[15px] text-ink-50">
-                Agent<span className="text-ember">Forge</span>
+                FFF<span className="text-ember">Foundation</span>
               </span>
             </a>
             <p className="mt-4 text-sm text-muted max-w-xs leading-relaxed">
-              Infrastructure for AI agents that take real actions, safely and
-              in production.
+              Forge · Fund · Flourish — infrastructure for founders building
+              AI agents that take real actions, safely and in production.
             </p>
             <div className="mt-6 flex items-center gap-3">
               {[Twitter, Github, Linkedin].map((Icon, i) => (
@@ -70,7 +70,7 @@ export default function Footer() {
 
         <div className="mt-14 pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-muted">
-            © {new Date().getFullYear()} AgentForge, Inc. All rights reserved.
+            © {new Date().getFullYear()} FFF Foundation. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-xs text-muted hover:text-ink-50 transition-colors">

@@ -6,8 +6,8 @@ import { Plus } from "lucide-react";
 
 const FAQS = [
   {
-    q: "What exactly is AgentForge?",
-    a: "AgentForge is a runtime and toolkit for building AI agents that take real actions — calling tools, writing to systems, and completing multi-step tasks — instead of just answering questions in a chat window.",
+    q: "What exactly is FFF Foundation?",
+    a: "FFF Foundation is a runtime and toolkit for building AI agents that take real actions — calling tools, writing to systems, and completing multi-step tasks — instead of just answering questions in a chat window.",
   },
   {
     q: "Which AI models can I use?",
@@ -18,7 +18,7 @@ const FAQS = [
     a: "You set limits on spend, which tools an agent can call, and how far it can act without approval. When an agent nears a limit, it pauses and asks a human instead of guessing.",
   },
   {
-    q: "Can I self-host AgentForge?",
+    q: "Can I self-host FFF Foundation?",
     a: "Yes. The Scale plan includes a self-hosted deployment option with your own infrastructure, so agent runs and data never leave your environment.",
   },
   {

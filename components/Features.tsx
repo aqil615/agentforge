@@ -68,7 +68,7 @@ export default function Features() {
           </h2>
           <p className="mt-4 text-muted text-lg leading-relaxed">
             Prototypes are easy. What breaks in production is state, retries,
-            and trust — AgentForge handles all three by default.
+            and trust — FFF Foundation handles all three by default.
           </p>
         </motion.div>
 

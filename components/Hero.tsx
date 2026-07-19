@@ -30,7 +30,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-3 py-1 text-xs font-mono text-muted mb-6"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-ember animate-flicker" />
-            AI AGENT INFRASTRUCTURE
+            FORGE · FUND · FLOURISH
           </motion.div>
 
           <motion.h1
@@ -50,9 +50,9 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="mt-6 text-lg text-muted max-w-xl leading-relaxed"
           >
-            AgentForge gives your team the runtime, tools, and guardrails to
-            ship autonomous AI agents into production — without duct-taping
-            five different frameworks together.
+            FFF Foundation gives early founders the runtime, tools, and
+            guardrails to ship autonomous AI agents into production —
+            without duct-taping five different frameworks together.
           </motion.p>
 
           <motion.div
@@ -62,10 +62,10 @@ export default function Hero() {
             className="mt-9 flex flex-col sm:flex-row gap-4"
           >
             <a
-              href="#pricing"
+              href="#contact"
               className="inline-flex items-center justify-center gap-2 rounded-md bg-ember-gradient text-ink font-semibold px-6 py-3.5 text-sm hover:brightness-110 transition-all shadow-lg shadow-ember/10 animate-pulse-glow"
             >
-              Start building free
+              Join the waitlist
               <ArrowRight className="h-4 w-4" />
             </a>
             <a

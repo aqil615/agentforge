@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Flame } from "lucide-react";
+import AuthModal from "@/components/AuthModal";
 
 const NAV_LINKS = [
   { label: "Features", href: "#features" },
@@ -14,6 +15,8 @@ const NAV_LINKS = [
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [authOpen, setAuthOpen] = useState(false);
+  const [authMode, setAuthMode] = useState<"signin" | "signup">("signin");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -21,6 +24,12 @@ export default function Header() {
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  function openAuth(mode: "signin" | "signup") {
+    setAuthMode(mode);
+    setAuthOpen(true);
+    setOpen(false);
+  }
 
   return (
     <header
@@ -36,7 +45,7 @@ export default function Header() {
             <Flame className="h-4 w-4 text-ember" strokeWidth={2.25} />
           </span>
           <span className="font-display font-semibold text-[15px] tracking-tight text-ink-50">
-            Agent<span className="text-ember">Forge</span>
+            FFF <span className="text-ember">Foundation</span>
           </span>
         </a>
 
@@ -53,18 +62,18 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:flex items-center gap-3">
-          <a
-            href="#contact"
+          <button
+            onClick={() => openAuth("signin")}
             className="text-sm text-muted hover:text-ink-50 transition-colors px-3 py-2"
           >
             Sign in
-          </a>
-          <a
-            href="#pricing"
+          </button>
+          <button
+            onClick={() => openAuth("signup")}
             className="text-sm font-medium bg-ink-50 text-ink px-4 py-2 rounded-md hover:bg-ember-hot transition-colors"
           >
-            Start building
-          </a>
+            Sign up
+          </button>
         </div>
 
         <button
@@ -96,17 +105,31 @@ export default function Header() {
                   {link.label}
                 </a>
               ))}
-              <a
-                href="#pricing"
-                onClick={() => setOpen(false)}
-                className="text-sm font-medium bg-ink-50 text-ink px-4 py-2.5 rounded-md text-center mt-2"
-              >
-                Start building
-              </a>
+              <div className="flex gap-3 mt-2">
+                <button
+                  onClick={() => openAuth("signin")}
+                  className="flex-1 text-sm text-muted border border-border rounded-md py-2.5"
+                >
+                  Sign in
+                </button>
+                <button
+                  onClick={() => openAuth("signup")}
+                  className="flex-1 text-sm font-medium bg-ink-50 text-ink rounded-md py-2.5"
+                >
+                  Sign up
+                </button>
+              </div>
             </div>
           </motion.div>
         )}
       </AnimatePresence>
+
+      <AuthModal
+        open={authOpen}
+        mode={authMode}
+        onClose={() => setAuthOpen(false)}
+        onSwitchMode={setAuthMode}
+      />
     </header>
   );
 }

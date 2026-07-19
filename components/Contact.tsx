@@ -40,13 +40,13 @@ export default function Contact() {
 
           <div className="mt-10 space-y-5">
             <a
-              href="mailto:hello@agentforge.dev"
+              href="mailto:hello@fffoundation.tech"
               className="flex items-center gap-3 text-sm text-ink-50 hover:text-ember-hot transition-colors"
             >
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-surface-2 border border-border">
                 <Mail className="h-4 w-4 text-ember" />
               </span>
-              hello@agentforge.dev
+              hello@fffoundation.tech
             </a>
             <div className="flex items-center gap-3 text-sm text-muted">
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-surface-2 border border-border">
